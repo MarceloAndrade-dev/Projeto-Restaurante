@@ -1,0 +1,44 @@
+Funcionalidades Principais
+
+------------------------------------------------------------------------------------------------------------------------
+Banco de Dados:
+
+Clientes, Cardapio, Pedidos Pendentes, Pedidos Completos
+
+Frames necessarios:
+
+Home page ✅ ---->
+
+"Aréa de Clientes"✅ -> Cadastrar Clientes, Lista de Clientes "Frequentes" (Aqueles que mais pediram no restaurante)
+
+"Aréa de Administração"✅ -> Adicionar, remover e atualizar itens do cardápio, Além de ver o banco de Pedidos Completos
+
+"Aréa de serviço" ✅ -> ((Criar pedido (Cria uma comanda para o cliente),
+Encerrar Comanda(Soma o valor dos pedidos do cliente e marca como pago),
+Lista de pedidos Pendentes(Todos com status de pendente),
+Cardapio(Para os garçons se orientarem,)))
+
+------------------------------------------------------------------------------------------------------------------------
+
+Criação de Pedido -----> Nome do prato, Quantidade, Preço, Mesa que o Pediu
+
+Enviar Nome do prato, Quantidade, e Preço para a lista de pedidos pendentes
+
+------------------------------------------------------------------------------------------------------------------------
+
+Encerrar comanda -----> Pegar todos os dados da comanda (Soma de valores dos pedidos e os marca como pago após confirmação dupla)
+                        Cadastra CPF do cliente
+                        Envia o Pedido  para o banco de Pedidos Completos
+
+------------------------------------------------------------------------------------------------------------------------
+
+Lista de Pedidos Pendentes ----> TableModel que recebe os pedidos da classe CriarPedido
+
+Entregar Pedido Retira o pedido do banco de pendentes
+
+(Mesmo Sistema de Alugar Livros do Projeto Anterior)
+------------------------------------------------------------------------------------------------------------------------
+
+Cardapio -----> Nome do Prato, Preço, Descrição, Status(Em falta ou Em estoque) e Categoria (exemplo: bebida, prato principal, sobremesa).
+
+------------------------------------------------------------------------------------------------------------------------
